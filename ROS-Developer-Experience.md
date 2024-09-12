@@ -58,4 +58,16 @@ In the development environment, we can split the state of the environment into t
 
 # Development process
 
-TODO
+TODO!
+
+Draft:
+- How to start development environment
+    - By default opening a perfectly configured IDE
+- What to do when you require a new system package / modify the underlay
+- What to do when you want to add thing to source code state
+    - If in source code folder, good
+    - If not in source code folder, symlink
+- What to do when you want to add thing to development state
+    - Same as above
+- How to clear development state, and why!
+- How to clear temporary state
