@@ -8,13 +8,13 @@ However, using ROS with Docker is not _that_ trivial. During the development pro
 
 In the quest of better integration of Docker to the development process, in the last iteration of the project, we setup the repo to be ran with dev containers. Here was the experience:
 
-### Positives
-> * Decent integration with VSCode, like automatically building and running the container
-### Negatives
-> * Spotty support outside of VSCode
-> * Requires learning a different way of configuring Docker containers, different from regular `docker` or `docker-compose` syntax
-> * Hard to define custom logic to handle host system specific behaviours: e.g. when the system has an Nvidia GPU or not
-> * Requires manual reconfiguring of host system to allow for X11 forwarding
+* Positives
+    * Decent integration with VSCode, like automatically building and running the container
+* Negatives
+    * Spotty support outside of VSCode
+    * Requires learning a different way of configuring Docker containers, different from regular `docker` or `docker-compose` syntax
+    * Hard to define custom logic to handle host system specific behaviours: e.g. when the system has an Nvidia GPU or not
+    * Requires manual reconfiguring of host system to allow for X11 forwarding
 
 
 The main challenge is mainly dealing with GUIs from ROS, since dev containers don't seem to be developed for GUIs in mind. It required OS specific configuration to enable X11 forwarding, and is often buggy or causes crashes. Also, it was hard to define custom scripting logic to modify the Docker configuration based on the host system.
