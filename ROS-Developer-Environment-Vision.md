@@ -55,19 +55,3 @@ In the development environment, we can split the state of the environment into t
 * Temporary state
     > The temporary state are things that should not persist even during sessions. 
     > Any modification not in `/root/repo` or `/root/dev_state` are temporary states.
-
-# Development process
-
-TODO!
-
-Draft:
-- How to start development environment
-    - By default opening a perfectly configured IDE
-- What to do when you require a new system package / modify the underlay
-- What to do when you want to add thing to source code state
-    - If in source code folder, good
-    - If not in source code folder, symlink
-- What to do when you want to add thing to development state
-    - Same as above
-- How to clear development state, and why!
-- How to clear temporary state
