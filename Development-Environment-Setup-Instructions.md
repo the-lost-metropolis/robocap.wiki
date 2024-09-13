@@ -3,6 +3,10 @@
 - [VSCode](https://code.visualstudio.com/)
 # Instructions
 ### Clone this repository
+We recommend using Github Desktop, or alternatively just use `git`:
+> ```bash
+> git clone https://github.com/shiukaheng/robocap.git
+> ```
 ### Build, launch docker, then launch remote VSCode:
 > ```bash
 > 
