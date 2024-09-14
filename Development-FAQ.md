@@ -1,0 +1,2 @@
+- Q: I can't push / publish branches on Github Desktop (Linux)
+- A: Switch to SSH https://github.com/shiftkey/desktop/issues/1031
