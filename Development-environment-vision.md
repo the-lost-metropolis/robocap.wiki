@@ -29,7 +29,7 @@ To reduce the stress of supporting different environments during development, we
 * Can launch Docker containers
 In theory, MacOS should run it with no issue, and Windows devices should too with WSL.
 
-# Seperation of states
+# Separation of states
 In the development environment, we can split the state of the environment into three portions.
 
 * Underlay image, for which should change minimally, containing:
