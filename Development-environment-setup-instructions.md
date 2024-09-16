@@ -27,3 +27,6 @@ VSCode will then prompt you to open a browser window:
 > <img width="357" alt="Screenshot 2024-09-13 at 6 34 14 PM" src="https://github.com/user-attachments/assets/489ec4a6-59b5-41d5-a83b-43c768567371">
 Which then opens up this virtual desktop:
 > <img width="592" alt="Screenshot 2024-09-13 at 6 36 32 PM" src="https://github.com/user-attachments/assets/b8b49187-4aff-4821-8f35-d6a3de658f78">
+# Launch script behaviour:
+- If source code changes, runs `prebuild` command to re-install all package dependencies and builds scripts.
+- If source code hasn't changed, directly run image.
