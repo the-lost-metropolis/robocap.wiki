@@ -7,28 +7,10 @@ We recommend using Github Desktop, or alternatively just use `git`:
 > ```bash
 > git clone https://github.com/shiukaheng/robocap.git
 > ```
-### Build, launch docker, then launch remote VSCode:
+### Build and start docker, and remoting into the container using VSCode in one command:
 > ```bash
-> 
->/build_docker.sh # Builds docker images
-> # [+] Building 0.7s (19/19) FINISHED                                                                                              docker:default
-> # ...
-> #  => => naming to docker.io/library/rbc_dev_ros:latest       
-> 
-> ./launch_docker.sh # Launches development docker
-> # SSH public key found. Mounting into container.
-> # Launching Docker container on:
-> # SSH port: 2222
-> # Web port: 8000
-> # GUI URL: http://heng-mint2.local:8000
-> # Use "./remote_vscode.sh 2222 heng-mint2.local" to launch VSCode in the container
-> # Using UID: 1000, GID: 1000
-> # Entering daemon mode; any further errors will be reported to:
-> #   '/run/user/1000/xpra/S15/server.log'
-> # Actual display used: :0
-> # Actual log file name is now: '/run/user/1000/xpra/0/server.log'          
->
-> ./remote_vscode.sh 2222 heng-mint2.local # Launches a SSH VSCode session
+>/launch_dev_docker.sh 
+> # ✅ Development environment is ready. To manually start a remote session into the container, run "./remote_vscode.sh 2222 heng-mint2.local", or to open the remote GUI, visit http://heng-mint2.local:8000.
 > ```
 ### Using GUI programs
 We use [Xpra](https://github.com/Xpra-org/xpra) (an open-source remote application project) to show GUI programs.
